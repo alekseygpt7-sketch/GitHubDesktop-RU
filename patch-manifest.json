@@ -1,0 +1,3062 @@
+{
+  "version": "4.0.1",
+  "patchVersion": "0.1.0",
+  "files": [
+    {
+      "name": "main.js",
+      "originalSha256": "ED7B5643A4C802C666E4CADBED4751EF7D57B846B6DA2DF70D35CBD52C4AA15D",
+      "patchedSha256": "267A1C13F2DD95FD8E659AACDF375A715C8EB5BF0220B77A89821A940AB7DD5E",
+      "operations": [
+        {
+          "offset": 203428,
+          "old": "\"&Remove…\"",
+          "new": "\"Удалить…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 203439,
+          "old": "\"&Remove\"",
+          "new": "\"Удалить\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 203453,
+          "old": "\"View &pull request on GitHub\"",
+          "new": "\"Открыть Pull Request на GitHub\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 203484,
+          "old": "\"Create &pull request\"",
+          "new": "\"Создать Pull Request\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 203528,
+          "old": "\"&File\"",
+          "new": "\"&Файл\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 203552,
+          "old": "\"New &repository…\"",
+          "new": "\"Новый репозиторий…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 203658,
+          "old": "\"Add &local repository…\"",
+          "new": "\"Добавить локальный репозиторий…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 203776,
+          "old": "\"Clo&ne repository…\"",
+          "new": "\"Клонировать репозиторий…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 203926,
+          "old": "\"&Options…\"",
+          "new": "\"Настройки…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204033,
+          "old": "\"E&xit\"",
+          "new": "\"Выход\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204081,
+          "old": "\"&Edit\"",
+          "new": "\"&Правка\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204117,
+          "old": "\"&Undo\"",
+          "new": "\"Отменить\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204145,
+          "old": "\"&Redo\"",
+          "new": "\"Повторить\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204175,
+          "old": "\"Cu&t\"",
+          "new": "\"Вырезать\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204202,
+          "old": "\"&Copy\"",
+          "new": "\"Копировать\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204231,
+          "old": "\"&Paste\"",
+          "new": "\"Вставить\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204248,
+          "old": "\"Select &all\"",
+          "new": "\"Выделить всё\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204332,
+          "old": "\"&Find\"",
+          "new": "\"Найти\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204406,
+          "old": "\"&View\"",
+          "new": "\"&Вид\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204430,
+          "old": "\"&Changes\"",
+          "new": "\"Изменения\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204518,
+          "old": "\"&History\"",
+          "new": "\"История\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204606,
+          "old": "\"Repository &list\"",
+          "new": "\"Список репозиториев\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204715,
+          "old": "\"&Branches list\"",
+          "new": "\"Список веток\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204816,
+          "old": "\"Wor&ktrees list\"",
+          "new": "\"Список рабочих деревьев\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 204927,
+          "old": "\"Go to &Summary\"",
+          "new": "\"Перейти к описанию коммита\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 205297,
+          "old": "\"Toggle &full screen\"",
+          "new": "\"Полноэкранный режим\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 205354,
+          "old": "\"Reset zoom\"",
+          "new": "\"Сбросить масштаб\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 205420,
+          "old": "\"Zoom in\"",
+          "new": "\"Увеличить масштаб\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 205480,
+          "old": "\"Zoom out\"",
+          "new": "\"Уменьшить масштаб\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 205542,
+          "old": "\"Expand active resizable\"",
+          "new": "\"Расширить активную панель\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 205683,
+          "old": "\"Contract active resizable\"",
+          "new": "\"Сузить активную панель\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 205829,
+          "old": "\"&Reload\"",
+          "new": "\"Перезагрузить\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 205982,
+          "old": "\"&Toggle developer tools\"",
+          "new": "\"Инструменты разработчика\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 206148,
+          "old": "\"Force P&ush…\"",
+          "new": "\"Принудительная отправка…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 206163,
+          "old": "\"Force P&ush\"",
+          "new": "\"Принудительная отправка\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 206177,
+          "old": "\"P&ush\"",
+          "new": "\"Отправить (Push)\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 206229,
+          "old": "\"&Repository\"",
+          "new": "\"&Репозиторий\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 206343,
+          "old": "\"Pu&ll\"",
+          "new": "\"Получить (Pull)\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 206419,
+          "old": "\"&Fetch\"",
+          "new": "\"Проверить обновления (Fetch)\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 206617,
+          "old": "\"&View on GitHub\"",
+          "new": "\"Открыть на GitHub\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 206713,
+          "old": "`O&pen in ${t??\"shell\"}`",
+          "new": "`Открыть в ${t??\"терминале\"}`",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 206812,
+          "old": "\"Show in E&xplorer\"",
+          "new": "\"Показать в Проводнике\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 206935,
+          "old": "`&Open in ${e??\"external editor\"}`",
+          "new": "`Открыть в ${e??\"редакторе\"}`",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 207069,
+          "old": "\"Open in GitHub &Copilot\"",
+          "new": "\"Открыть в GitHub Copilot\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 207192,
+          "old": "\"Open &with…\"",
+          "new": "\"Открыть с помощью…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 207364,
+          "old": "\"Create &issue on GitHub\"",
+          "new": "\"Создать задачу на GitHub\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 207497,
+          "old": "\"New work&tree…\"",
+          "new": "\"Новое рабочее дерево…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 207585,
+          "old": "\"Repository &settings…\"",
+          "new": "\"Настройки репозитория…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 207696,
+          "old": "\"New &branch…\"",
+          "new": "\"Новая ветка…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 207796,
+          "old": "\"&Rename…\"",
+          "new": "\"Переименовать…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 207892,
+          "old": "\"&Delete…\"",
+          "new": "\"Удалить…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 207991,
+          "old": "\"Discard all changes…\"",
+          "new": "\"Отменить все изменения…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 208121,
+          "old": "\"&Stash all changes…\"",
+          "new": "\"Отложить все изменения…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 208143,
+          "old": "\"&Stash all changes\"",
+          "new": "\"Отложить все изменения\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 208260,
+          "old": "`&Update from ${i}`",
+          "new": "`Обновить из ${i}`",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 208429,
+          "old": "\"&Compare to branch\"",
+          "new": "\"Сравнить с веткой\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 208543,
+          "old": "\"&Merge into current branch…\"",
+          "new": "\"Объединить с текущей веткой…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 208656,
+          "old": "\"Squas&h and merge into current branch…\"",
+          "new": "\"Объединить коммиты и влить в текущую ветку…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 208802,
+          "old": "\"R&ebase current branch…\"",
+          "new": "\"Перебазировать текущую ветку…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 208916,
+          "old": "\"Compare on &GitHub\"",
+          "new": "\"Сравнить на GitHub\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 209030,
+          "old": "\"View branch on GitHub\"",
+          "new": "\"Открыть ветку на GitHub\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 209151,
+          "old": "\"Preview pull request\"",
+          "new": "\"Предпросмотр Pull Request\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 209378,
+          "old": "\"&Branch\"",
+          "new": "\"&Ветка\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 209428,
+          "old": "\"Report issue…\"",
+          "new": "\"Сообщить о проблеме…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 209520,
+          "old": "\"&Contact GitHub support…\"",
+          "new": "\"Связаться с поддержкой GitHub…\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 209653,
+          "old": "\"Show User Guides\"",
+          "new": "\"Руководство пользователя\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 209730,
+          "old": "\"Show keyboard shortcuts\"",
+          "new": "\"Горячие клавиши\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 209884,
+          "old": "\"S&how logs in Explorer\"",
+          "new": "\"Показать журналы в Проводнике\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 210072,
+          "old": "\"&Help\"",
+          "new": "\"&Справка\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 210104,
+          "old": "\"&About GitHub Desktop\"",
+          "new": "\"О GitHub Desktop\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 210203,
+          "old": "\"H&ide stashed changes\"",
+          "new": "\"Скрыть отложенные изменения\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 210227,
+          "old": "\"Sho&w stashed changes\"",
+          "new": "\"Показать отложенные изменения\"",
+          "source": "main-process/menu/build-default-menu.ts"
+        },
+        {
+          "offset": 222808,
+          "old": "\"Set spellcheck to English\"",
+          "new": "\"Проверять правописание на английском\"",
+          "source": "main-process/menu/build-spell-check-menu.ts"
+        },
+        {
+          "offset": 222839,
+          "old": "\"Set spellcheck to system language\"",
+          "new": "\"Проверять правописание на языке системы\"",
+          "source": "main-process/menu/build-spell-check-menu.ts"
+        },
+        {
+          "offset": 232605,
+          "old": "\"Add to dictionary\"",
+          "new": "\"Добавить в словарь\"",
+          "source": "main-process/menu/build-spell-check-menu.ts"
+        }
+      ]
+    },
+    {
+      "name": "renderer.js",
+      "originalSha256": "DF3EB963FD15715825A73F28309F16F559885DBA9C1400C80B7BAFFAA4884BFF",
+      "patchedSha256": "B512D11D91C4F6FD19D346E3F899923F596109FCD44B175B5C4A7870CD83B039",
+      "operations": [
+        {
+          "offset": 2413330,
+          "old": "\"The currently checked out branch is\"",
+          "new": "\"Текущая ветка:\"",
+          "source": "ui/repositories-list/repository-list-item.tsx"
+        },
+        {
+          "offset": 2413724,
+          "old": "\"There are uncommitted changes in this repository\"",
+          "new": "\"В репозитории есть несохранённые в коммитах изменения\"",
+          "source": "ui/repositories-list/repository-list-item.tsx"
+        },
+        {
+          "offset": 2416220,
+          "old": "\"Copy repo name\"",
+          "new": "\"Копировать имя репозитория\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2416272,
+          "old": "\"Copy repo path\"",
+          "new": "\"Копировать путь репозитория\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2416343,
+          "old": "\"View on GitHub\"",
+          "new": "\"Открыть на GitHub\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2416636,
+          "old": "\"Remove…\"",
+          "new": "\"Удалить…\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2416646,
+          "old": "\"Remove\"",
+          "new": "\"Удалить\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2416787,
+          "old": "\"Create\"",
+          "new": "\"Создать\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2416796,
+          "old": "\"Change\"",
+          "new": "\"Изменить\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2416894,
+          "old": "\"Remove alias\"",
+          "new": "\"Удалить псевдоним\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2417133,
+          "old": "\"Show worktrees\"",
+          "new": "\"Показать рабочие деревья\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2417194,
+          "old": "\"New worktree…\"",
+          "new": "\"Новое рабочее дерево…\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2417774,
+          "old": "\"Account\"",
+          "new": "\"Аккаунт\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2417872,
+          "old": "\"Repository settings…\"",
+          "new": "\"Настройки репозитория…\"",
+          "source": "ui/repositories-list/repository-list-item-context-menu.ts"
+        },
+        {
+          "offset": 2572284,
+          "old": "\"The currently checked out branch is\"",
+          "new": "\"Текущая ветка:\"",
+          "source": "ui/repositories-list/repositories-list.tsx"
+        },
+        {
+          "offset": 2572638,
+          "old": "\"There are uncommitted changes in this repository.\"",
+          "new": "\"В репозитории есть незакоммиченные изменения.\"",
+          "source": "ui/repositories-list/repositories-list.tsx"
+        },
+        {
+          "offset": 2572889,
+          "old": "\"Full Name: \"",
+          "new": "\"Полное имя: \"",
+          "source": "ui/repositories-list/repositories-list.tsx"
+        },
+        {
+          "offset": 2573031,
+          "old": "\"Path: \"",
+          "new": "\"Путь: \"",
+          "source": "ui/repositories-list/repositories-list.tsx"
+        },
+        {
+          "offset": 2573557,
+          "old": "\"Unassociated\"",
+          "new": "\"Без привязки\"",
+          "source": "ui/repositories-list/repositories-list.tsx"
+        },
+        {
+          "offset": 2573638,
+          "old": "\"Other\"",
+          "new": "\"Другие\"",
+          "source": "ui/repositories-list/repositories-list.tsx"
+        },
+        {
+          "offset": 2573690,
+          "old": "\"Recent\"",
+          "new": "\"Недавние\"",
+          "source": "ui/repositories-list/repositories-list.tsx"
+        },
+        {
+          "offset": 2576611,
+          "old": "\"Sorry, I can't find that repository\"",
+          "new": "\"Репозиторий не найден\"",
+          "source": "ui/repositories-list/repositories-list.tsx"
+        },
+        {
+          "offset": 2577100,
+          "old": "\"Clone repository…\"",
+          "new": "\"Клонировать репозиторий…\"",
+          "source": "ui/repositories-list/repositories-list.tsx"
+        },
+        {
+          "offset": 2577158,
+          "old": "\"Create new repository…\"",
+          "new": "\"Создать репозиторий…\"",
+          "source": "ui/repositories-list/repositories-list.tsx"
+        },
+        {
+          "offset": 2577225,
+          "old": "\"Add existing repository…\"",
+          "new": "\"Добавить существующий репозиторий…\"",
+          "source": "ui/repositories-list/repositories-list.tsx"
+        },
+        {
+          "offset": 2585961,
+          "old": "\"Undo is disabled while the repository is being updated\"",
+          "new": "\"Отмена недоступна во время обновления репозитория\"",
+          "source": "ui/changes/undo-commit.tsx"
+        },
+        {
+          "offset": 2586132,
+          "old": "\"Undo commit\"",
+          "new": "\"Отменить коммит\"",
+          "source": "ui/changes/undo-commit.tsx"
+        },
+        {
+          "offset": 2659806,
+          "old": "\"Warning\"",
+          "new": "\"Предупреждение\"",
+          "source": "ui/changes/commit-warning.tsx"
+        },
+        {
+          "offset": 2659835,
+          "old": "\"Information\"",
+          "new": "\"Информация\"",
+          "source": "ui/changes/commit-warning.tsx"
+        },
+        {
+          "offset": 2659862,
+          "old": "\"Error\"",
+          "new": "\"Ошибка\"",
+          "source": "ui/changes/commit-warning.tsx"
+        },
+        {
+          "offset": 2671732,
+          "old": "this.props.cancelButtonText||\"Cancel\"",
+          "new": "this.props.cancelButtonText||\"Отмена\"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 2675488,
+          "old": "\"View commit author information\"",
+          "new": "\"Сведения об авторе коммита\"",
+          "source": "ui/changes/commit-message-avatar.tsx"
+        },
+        {
+          "offset": 2676995,
+          "old": "\"Edit account identity\"",
+          "new": "\"Изменить данные автора\"",
+          "source": "ui/changes/commit-message-avatar.tsx"
+        },
+        {
+          "offset": 2677753,
+          "old": "\"Open git settings\"",
+          "new": "\"Открыть настройки Git\"",
+          "source": "ui/changes/commit-message-avatar.tsx"
+        },
+        {
+          "offset": 2678316,
+          "old": "\"Your Account Emails\"",
+          "new": "\"Адреса электронной почты аккаунта\"",
+          "source": "ui/changes/commit-message-avatar.tsx"
+        },
+        {
+          "offset": 2678932,
+          "old": "\"Ignore\"",
+          "new": "\"Игнорировать\"",
+          "source": "ui/changes/commit-message-avatar.tsx"
+        },
+        {
+          "offset": 2679016,
+          "old": "\"Update email\"",
+          "new": "\"Обновить email\"",
+          "source": "ui/changes/commit-message-avatar.tsx"
+        },
+        {
+          "offset": 2679386,
+          "old": "\"Learn more about commit attribution\"",
+          "new": "\"Подробнее об авторстве коммитов\"",
+          "source": "ui/changes/commit-message-avatar.tsx"
+        },
+        {
+          "offset": 2680465,
+          "old": "\"Options\"",
+          "new": "\"Настройки\"",
+          "source": "ui/changes/commit-message-avatar.tsx"
+        },
+        {
+          "offset": 2680626,
+          "old": "\"Unknown user\"",
+          "new": "\"Неизвестный пользователь\"",
+          "source": "ui/changes/commit-message-avatar.tsx"
+        },
+        {
+          "offset": 2684497,
+          "old": "\"Remote URL\"",
+          "new": "\"Адрес удалённого репозитория\"",
+          "source": "ui/repository-settings/remote.tsx"
+        },
+        {
+          "offset": 2685968,
+          "old": "\"Ignored files\"",
+          "new": "\"Игнорируемые файлы\"",
+          "source": "ui/repository-settings/git-ignore.tsx"
+        },
+        {
+          "offset": 2686040,
+          "old": "\"Ignored files\"",
+          "new": "\"Игнорируемые файлы\"",
+          "source": "ui/repository-settings/git-ignore.tsx"
+        },
+        {
+          "offset": 2686579,
+          "old": "\"Publish\"",
+          "new": "\"Опубликовать\"",
+          "source": "ui/repository-settings/no-remote.tsx"
+        },
+        {
+          "offset": 2689479,
+          "old": "\"To contribute to the parent repository\"",
+          "new": "\"Для участия в исходном репозитории\"",
+          "source": "ui/repository-settings/fork-settings.tsx"
+        },
+        {
+          "offset": 2689541,
+          "old": "\"For my own purposes\"",
+          "new": "\"Для собственных целей\"",
+          "source": "ui/repository-settings/fork-settings.tsx"
+        },
+        {
+          "offset": 2689820,
+          "old": "\"I'll be using this fork…\"",
+          "new": "\"Я буду использовать этот форк…\"",
+          "source": "ui/repository-settings/fork-settings.tsx"
+        },
+        {
+          "offset": 2694449,
+          "old": "\"Use my global Git config\"",
+          "new": "\"Использовать глобальную конфигурацию Git\"",
+          "source": "ui/repository-settings/git-config.tsx"
+        },
+        {
+          "offset": 2694496,
+          "old": "\"Use a local Git config\"",
+          "new": "\"Использовать локальную конфигурацию Git\"",
+          "source": "ui/repository-settings/git-config.tsx"
+        },
+        {
+          "offset": 2694740,
+          "old": "\"GitHub Desktop manages this repository's commit identity\"",
+          "new": "\"GitHub Desktop управляет авторством коммитов этого репозитория\"",
+          "source": "ui/repository-settings/git-config.tsx"
+        },
+        {
+          "offset": 2695402,
+          "old": "\"For this repository I wish to\"",
+          "new": "\"Для этого репозитория я хочу\"",
+          "source": "ui/repository-settings/git-config.tsx"
+        },
+        {
+          "offset": 2697744,
+          "old": "\"Repository settings\"",
+          "new": "\"Настройки репозитория\"",
+          "source": "ui/repository-settings/repository-settings.tsx"
+        },
+        {
+          "offset": 2698214,
+          "old": "\"Ignored files\"",
+          "new": "\"Игнорируемые файлы\"",
+          "source": "ui/repository-settings/repository-settings.tsx"
+        },
+        {
+          "offset": 2698316,
+          "old": "\"Git config\"",
+          "new": "\"Конфигурация Git\"",
+          "source": "ui/repository-settings/repository-settings.tsx"
+        },
+        {
+          "offset": 2698418,
+          "old": "\"Fork behavior\"",
+          "new": "\"Настройки форка\"",
+          "source": "ui/repository-settings/repository-settings.tsx"
+        },
+        {
+          "offset": 2698571,
+          "old": "\"Save\"",
+          "new": "\"Сохранить\"",
+          "source": "ui/repository-settings/repository-settings.tsx"
+        },
+        {
+          "offset": 2701236,
+          "old": "\"Account\"",
+          "new": "\"Аккаунт\"",
+          "source": "ui/repository-settings/repository-settings.tsx"
+        },
+        {
+          "offset": 2701386,
+          "old": "\"None (unassigned)\"",
+          "new": "\"Нет (не назначен)\"",
+          "source": "ui/repository-settings/repository-settings.tsx"
+        },
+        {
+          "offset": 2722452,
+          "old": "`Fetch ${t}`",
+          "new": "`Проверить ${t} (Fetch)`",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 2722477,
+          "old": "`Fetch the latest changes from ${t}`",
+          "new": "`Проверить обновления из ${t}`",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 2722723,
+          "old": "\"Warning:\"",
+          "new": "\"Внимание:\"",
+          "source": "ui/toolbar/push-pull-button-dropdown.tsx"
+        },
+        {
+          "offset": 2722920,
+          "old": "`Force push ${t}`",
+          "new": "`Принудительно отправить в ${t}`",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 2724097,
+          "old": "\"Last fetched \"",
+          "new": "\"Проверено: \"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 2724145,
+          "old": "\"Never fetched\"",
+          "new": "\"Обновления ещё не проверялись\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2724970,
+          "old": "\"Pull, push, or fetch\"",
+          "new": "\"Получение, отправка или проверка обновлений\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2725233,
+          "old": "\"Hang on…\"",
+          "new": "\"Подождите…\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2725607,
+          "old": "\"Push, pull, fetch options\"",
+          "new": "\"Параметры синхронизации\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2727320,
+          "old": "\"Push pull button\"",
+          "new": "\"Кнопка синхронизации\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2727602,
+          "old": "\"Local commit run\"",
+          "new": "\"Локальная серия коммитов\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2727633,
+          "old": "\"Finish or cancel before syncing\"",
+          "new": "\"Завершите или отмените перед синхронизацией\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2728765,
+          "old": "\"Publish repository\"",
+          "new": "\"Опубликовать репозиторий\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2728798,
+          "old": "\"Publish this repository to GitHub\"",
+          "new": "\"Опубликовать этот репозиторий на GitHub\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2728937,
+          "old": "\"Rebase in progress\"",
+          "new": "\"Выполняется перебазирование\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2728958,
+          "old": "\"Cannot publish detached HEAD\"",
+          "new": "\"Нельзя опубликовать отделённый HEAD\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2729053,
+          "old": "\"Publish branch\"",
+          "new": "\"Опубликовать ветку\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2729147,
+          "old": "\"Publish this branch to GitHub\"",
+          "new": "\"Опубликовать эту ветку на GitHub\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2729179,
+          "old": "\"Publish this branch to the remote\"",
+          "new": "\"Опубликовать эту ветку в удалённом репозитории\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2729362,
+          "old": "\"Publish branch\"",
+          "new": "\"Опубликовать ветку\"",
+          "source": "ui/toolbar/push-pull-button.tsx"
+        },
+        {
+          "offset": 2729524,
+          "old": "`Fetch ${e}`",
+          "new": "`Проверить ${e} (Fetch)`",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 2729677,
+          "old": "`Pull ${e} with rebase`",
+          "new": "`Получить ${e} с rebase`",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 2729701,
+          "old": "`Pull ${e}`",
+          "new": "`Получить ${e} (Pull)`",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 2730156,
+          "old": "`Push ${e}`",
+          "new": "`Отправить в ${e} (Push)`",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 2730379,
+          "old": "`Force push ${e}`",
+          "new": "`Принудительно отправить в ${e}`",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 2731944,
+          "old": "\"Publish branch?\"",
+          "new": "\"Опубликовать ветку?\"",
+          "source": "ui/branches/push-branch-commits.tsx"
+        },
+        {
+          "offset": 2731962,
+          "old": "\"Push local changes?\"",
+          "new": "\"Отправить локальные изменения?\"",
+          "source": "ui/branches/push-branch-commits.tsx"
+        },
+        {
+          "offset": 2732077,
+          "old": "\"Publish branch\"",
+          "new": "\"Опубликовать ветку\"",
+          "source": "ui/branches/push-branch-commits.tsx"
+        },
+        {
+          "offset": 2732131,
+          "old": "\"Push commits\"",
+          "new": "\"Отправить коммиты\"",
+          "source": "ui/branches/push-branch-commits.tsx"
+        },
+        {
+          "offset": 2732163,
+          "old": "\"Create without pushing\"",
+          "new": "\"Создать без отправки\"",
+          "source": "ui/branches/push-branch-commits.tsx"
+        },
+        {
+          "offset": 2733421,
+          "old": "\"Sorry, I can't find that branch\"",
+          "new": "\"Ветка не найдена\"",
+          "source": "ui/branches/no-branches.tsx"
+        },
+        {
+          "offset": 2733966,
+          "old": "\"Sorry, I can't find that branch\"",
+          "new": "\"Ветка не найдена\"",
+          "source": "ui/branches/no-branches.tsx"
+        },
+        {
+          "offset": 2734207,
+          "old": "\"Rename…\"",
+          "new": "\"Переименовать…\"",
+          "source": "ui/branches/branch-list-item-context-menu.tsx"
+        },
+        {
+          "offset": 2734283,
+          "old": "\"Copy branch name\"",
+          "new": "\"Копировать имя ветки\"",
+          "source": "ui/branches/branch-list-item-context-menu.tsx"
+        },
+        {
+          "offset": 2734357,
+          "old": "\"View Branch on GitHub\"",
+          "new": "\"Открыть ветку на GitHub\"",
+          "source": "ui/branches/branch-list-item-context-menu.tsx"
+        },
+        {
+          "offset": 2734424,
+          "old": "\"View Pull Request on GitHub\"",
+          "new": "\"Открыть Pull Request на GitHub\"",
+          "source": "ui/branches/branch-list-item-context-menu.tsx"
+        },
+        {
+          "offset": 2734497,
+          "old": "\"Checkout in new worktree…\"",
+          "new": "\"Переключиться в новом рабочем дереве…\"",
+          "source": "ui/branches/branch-list-item-context-menu.tsx"
+        },
+        {
+          "offset": 2734596,
+          "old": "\"Delete…\"",
+          "new": "\"Удалить…\"",
+          "source": "ui/branches/branch-list-item-context-menu.tsx"
+        },
+        {
+          "offset": 2737570,
+          "old": "\"Full Name: \"",
+          "new": "\"Полное имя: \"",
+          "source": "ui/branches/branch-list.tsx"
+        },
+        {
+          "offset": 2737664,
+          "old": "\"Last Modified: \"",
+          "new": "\"Последнее изменение: \"",
+          "source": "ui/branches/branch-list.tsx"
+        },
+        {
+          "offset": 2738189,
+          "old": "\"Default branch\"",
+          "new": "\"Ветка по умолчанию\"",
+          "source": "ui/branches/branch-list.tsx"
+        },
+        {
+          "offset": 2738219,
+          "old": "\"Recent branches\"",
+          "new": "\"Недавние ветки\"",
+          "source": "ui/branches/branch-list.tsx"
+        },
+        {
+          "offset": 2738249,
+          "old": "\"Other branches\"",
+          "new": "\"Другие ветки\"",
+          "source": "ui/branches/branch-list.tsx"
+        },
+        {
+          "offset": 2743181,
+          "old": "\"Sorry, I can't find that pull request!\"",
+          "new": "\"Pull Request не найден!\"",
+          "source": "ui/branches/no-pull-requests.tsx"
+        },
+        {
+          "offset": 2743300,
+          "old": "\"Hang tight\"",
+          "new": "\"Подождите\"",
+          "source": "ui/branches/no-pull-requests.tsx"
+        },
+        {
+          "offset": 2743387,
+          "old": "\"You're all set!\"",
+          "new": "\"Всё готово!\"",
+          "source": "ui/branches/no-pull-requests.tsx"
+        },
+        {
+          "offset": 2744694,
+          "old": "\"Hang Tight. Loading pull requests as fast as I can!\"",
+          "new": "\"Загрузка Pull Request…\"",
+          "source": "ui/branches/pull-request-list.tsx"
+        },
+        {
+          "offset": 2746595,
+          "old": "\"View Pull Request on GitHub\"",
+          "new": "\"Открыть Pull Request на GitHub\"",
+          "source": "ui/branches/pull-request-list-item-context-menu.tsx"
+        },
+        {
+          "offset": 2746668,
+          "old": "\"Checkout in new worktree…\"",
+          "new": "\"Переключиться в новом рабочем дереве…\"",
+          "source": "ui/branches/pull-request-list-item-context-menu.tsx"
+        },
+        {
+          "offset": 2748322,
+          "old": "\"Refresh the list of pull requests\"",
+          "new": "\"Обновить список Pull Request\"",
+          "source": "ui/branches/pull-request-list.tsx"
+        },
+        {
+          "offset": 2843410,
+          "old": "\"Branches\"",
+          "new": "\"Ветки\"",
+          "source": "ui/branches/branches-container.tsx"
+        },
+        {
+          "offset": 2843501,
+          "old": "\"Pull requests\"",
+          "new": "\"Pull Request\"",
+          "source": "ui/branches/branches-container.tsx"
+        },
+        {
+          "offset": 2845389,
+          "old": "\"New branch\"",
+          "new": "\"Новая ветка\"",
+          "source": "ui/branches/branches-container.tsx"
+        },
+        {
+          "offset": 2866207,
+          "old": "\"Current branch\"",
+          "new": "\"Текущая ветка\"",
+          "source": "ui/toolbar/branch-dropdown.tsx"
+        },
+        {
+          "offset": 2866563,
+          "old": "\"Currently on a detached HEAD\"",
+          "new": "\"Текущий HEAD отделён от ветки\"",
+          "source": "ui/toolbar/branch-dropdown.tsx"
+        },
+        {
+          "offset": 2866605,
+          "old": "\"Detached HEAD\"",
+          "new": "\"Отделённый HEAD\"",
+          "source": "ui/toolbar/branch-dropdown.tsx"
+        },
+        {
+          "offset": 2866897,
+          "old": "\"Rebasing branch\"",
+          "new": "\"Перебазирование ветки\"",
+          "source": "ui/toolbar/branch-dropdown.tsx"
+        },
+        {
+          "offset": 2867470,
+          "old": "\"Current branch dropdown button\"",
+          "new": "\"Список текущих веток\"",
+          "source": "ui/toolbar/branch-dropdown.tsx"
+        },
+        {
+          "offset": 2876953,
+          "old": "\"New worktree…\"",
+          "new": "\"Новое рабочее дерево…\"",
+          "source": "ui/toolbar/worktree-dropdown.tsx"
+        },
+        {
+          "offset": 2877970,
+          "old": "\"Current worktree\"",
+          "new": "\"Текущее рабочее дерево\"",
+          "source": "ui/toolbar/worktree-dropdown.tsx"
+        },
+        {
+          "offset": 2878623,
+          "old": "\"Current worktree dropdown button\"",
+          "new": "\"Список рабочих деревьев\"",
+          "source": "ui/toolbar/worktree-dropdown.tsx"
+        },
+        {
+          "offset": 2879063,
+          "old": "\"Revert progress button\"",
+          "new": "\"Ход отмены\"",
+          "source": "ui/toolbar/revert-progress.tsx"
+        },
+        {
+          "offset": 2879117,
+          "old": "\"Reverting…\"",
+          "new": "\"Отмена…\"",
+          "source": "ui/toolbar/revert-progress.tsx"
+        },
+        {
+          "offset": 3345650,
+          "old": "\"Details\"",
+          "new": "\"Подробности\"",
+          "source": "ui/changes/copilot-commit-panel.tsx"
+        },
+        {
+          "offset": 3346475,
+          "old": "\"Create an empty commit\"",
+          "new": "\"Создать пустой коммит\"",
+          "source": "ui/changes/copilot-commit-panel.tsx"
+        },
+        {
+          "offset": 3349238,
+          "old": "\"Commit\"",
+          "new": "\"Коммит\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3349259,
+          "old": "\"Write the commit summary and description yourself.\"",
+          "new": "\"Самостоятельно написать заголовок и описание коммита.\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3349333,
+          "old": "\"Commit with Copilot\"",
+          "new": "\"Коммит с Copilot\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3365410,
+          "old": "\"Remove co-authors\"",
+          "new": "\"Удалить соавторов\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3365430,
+          "old": "\"Add co-authors\"",
+          "new": "\"Добавить соавторов\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3366614,
+          "old": "\"Disable commit spellcheck\"",
+          "new": "\"Отключить проверку правописания\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3366642,
+          "old": "\"Enable commit spellcheck\"",
+          "new": "\"Включить проверку правописания\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3368196,
+          "old": "\"Configure commit options\"",
+          "new": "\"Настроить параметры коммита\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3369171,
+          "old": "\"Push after committing\"",
+          "new": "\"Отправить после коммита\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3369320,
+          "old": "\"Bypass Commit hooks\"",
+          "new": "\"Пропустить хуки коммита\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3369514,
+          "old": "\"Add Signed-off-by trailer\"",
+          "new": "\"Добавить строку Signed-off-by\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3369753,
+          "old": "\"Allow empty commit\"",
+          "new": "\"Разрешить пустой коммит\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3375641,
+          "old": "\"Commit message rule failures\"",
+          "new": "\"Нарушения правил сообщения коммита\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3376212,
+          "old": "\"Amending\"",
+          "new": "\"Исправление\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3376223,
+          "old": "\"Amend\"",
+          "new": "\"Исправить\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3376233,
+          "old": "\"Committing\"",
+          "new": "\"Создание коммита\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3376246,
+          "old": "\"Commit\"",
+          "new": "\"Коммит\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3377124,
+          "old": "\"A commit summary is required to commit\"",
+          "new": "\"Для коммита требуется заголовок\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3377277,
+          "old": "\"Committing changes…\"",
+          "new": "\"Создание коммита…\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3377306,
+          "old": "\"Select one or more files to commit\"",
+          "new": "\"Выберите один или несколько файлов\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3378200,
+          "old": "\"Your commit author email does not meet this repository's rules.\"",
+          "new": "\"Email автора не соответствует правилам репозитория.\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3378278,
+          "old": "\"Select one or more files to commit\"",
+          "new": "\"Выберите один или несколько файлов\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3378880,
+          "old": "\"Choose how to commit\"",
+          "new": "\"Выберите способ создания коммита\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3380157,
+          "old": "\"Great commit summaries contain fewer than 50 characters. Place extra information in the description field.\"",
+          "new": "\"Желательно, чтобы заголовок коммита содержал менее 50 символов. Дополнительные сведения укажите в описании.\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3380628,
+          "old": "\"Warning\"",
+          "new": "\"Внимание\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3380671,
+          "old": "\"Error\"",
+          "new": "\"Ошибка\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3381260,
+          "old": "\"Optimizing repository…\"",
+          "new": "\"Оптимизация репозитория…\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3381613,
+          "old": "\"Show commit progress\"",
+          "new": "\"Показать процесс коммита\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3383230,
+          "old": "\"Create commit\"",
+          "new": "\"Создать коммит\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3383651,
+          "old": "\"Summary\"",
+          "new": "\"Заголовок\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3383686,
+          "old": "\"Commit summary\"",
+          "new": "\"Заголовок коммита\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3384280,
+          "old": "\"Description\"",
+          "new": "\"Описание\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3384514,
+          "old": "\"Commit description\"",
+          "new": "\"Описание коммита\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3384554,
+          "old": "\"Description\"",
+          "new": "\"Описание\"",
+          "source": "ui/changes/commit-message.tsx"
+        },
+        {
+          "offset": 3392298,
+          "old": "\"Continue rebase\"",
+          "new": "\"Продолжить перебазирование\"",
+          "source": "ui/changes/continue-rebase.tsx"
+        },
+        {
+          "offset": 3392370,
+          "old": "\"Resolve all conflicts before continuing\"",
+          "new": "\"Перед продолжением разрешите все конфликты\"",
+          "source": "ui/changes/continue-rebase.tsx"
+        },
+        {
+          "offset": 3392856,
+          "old": "\"Rebasing\"",
+          "new": "\"Перебазирование\"",
+          "source": "ui/changes/continue-rebase.tsx"
+        },
+        {
+          "offset": 3392867,
+          "old": "\"Continue rebase\"",
+          "new": "\"Продолжить перебазирование\"",
+          "source": "ui/changes/continue-rebase.tsx"
+        },
+        {
+          "offset": 3474915,
+          "old": "\"Filter Options\"",
+          "new": "\"Параметры фильтра\"",
+          "source": "ui/changes/changes-list-filter-options.tsx"
+        },
+        {
+          "offset": 3475024,
+          "old": "\"Close\"",
+          "new": "\"Закрыть\"",
+          "source": "ui/changes/changes-list-filter-options.tsx"
+        },
+        {
+          "offset": 3475999,
+          "old": "\"Clear filters\"",
+          "new": "\"Сбросить фильтры\"",
+          "source": "ui/changes/changes-list-filter-options.tsx"
+        },
+        {
+          "offset": 3476133,
+          "old": "\"Filter Options \"",
+          "new": "\"Параметры фильтра \"",
+          "source": "ui/changes/changes-list-filter-options.tsx"
+        },
+        {
+          "offset": 3480802,
+          "old": "\"Discard changes\"",
+          "new": "\"Отменить изменения\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3481201,
+          "old": "\"Discard all changes…\"",
+          "new": "\"Отменить все изменения…\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3481276,
+          "old": "\"Stash all changes…\"",
+          "new": "\"Отложить все изменения…\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3481297,
+          "old": "\"Stash all changes\"",
+          "new": "\"Отложить все изменения\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3482726,
+          "old": "\"Ignore file (add to .gitignore)\"",
+          "new": "\"Игнорировать файл (добавить в .gitignore)\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3482996,
+          "old": "\"Ignore folder (add to .gitignore)\"",
+          "new": "\"Игнорировать папку (добавить в .gitignore)\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3483442,
+          "old": "\"Include selected files\"",
+          "new": "\"Включить выбранные файлы\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3483532,
+          "old": "\"Exclude selected files\"",
+          "new": "\"Исключить выбранные файлы\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3484704,
+          "old": "\"Summary (required)\"",
+          "new": "\"Заголовок (обязательно)\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3492463,
+          "old": "\"Stashed Changes\"",
+          "new": "\"Отложенные изменения\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3495722,
+          "old": "\"Filter\"",
+          "new": "\"Фильтр\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3498290,
+          "old": "\"Warning:\"",
+          "new": "\"Внимание:\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3498332,
+          "old": "\"Hidden changes will be committed. \"",
+          "new": "\"Скрытые изменения будут включены в коммит. \"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3498845,
+          "old": "\"No files match your current filters\"",
+          "new": "\"Нет файлов, соответствующих фильтрам\"",
+          "source": "ui/changes/filter-changes-list.tsx"
+        },
+        {
+          "offset": 3517890,
+          "old": "\"Options\"",
+          "new": "\"Настройки\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3519458,
+          "old": "\"View your stashed changes\"",
+          "new": "\"Просмотреть отложенные изменения\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3519549,
+          "old": "\"View stash\"",
+          "new": "\"Открыть отложенные изменения\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3520105,
+          "old": "\"Publish your repository to GitHub\"",
+          "new": "\"Опубликуйте репозиторий на GitHub\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3520153,
+          "old": "\"This repository is currently only available on your local machine. By publishing it on GitHub you can share it, and collaborate with others.\"",
+          "new": "\"Репозиторий доступен только на этом компьютере. После публикации на GitHub вы сможете делиться им и работать совместно.\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3520332,
+          "old": "\"Publish repository\"",
+          "new": "\"Опубликовать репозиторий\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3521206,
+          "old": "\"Publish your branch\"",
+          "new": "\"Опубликуйте ветку\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3521291,
+          "old": "\"Publish branch\"",
+          "new": "\"Опубликовать ветку\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3523958,
+          "old": "\"Create a Pull Request from your current branch\"",
+          "new": "\"Создать Pull Request из текущей ветки\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3524013,
+          "old": "\"Create Pull Request\"",
+          "new": "\"Создать Pull Request\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3524240,
+          "old": "\"Preview the Pull Request from your current branch\"",
+          "new": "\"Предпросмотр Pull Request из текущей ветки\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3524298,
+          "old": "\"Preview Pull Request\"",
+          "new": "\"Предпросмотр Pull Request\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3525849,
+          "old": "\"No local changes\"",
+          "new": "\"Нет локальных изменений\"",
+          "source": "ui/changes/no-changes.tsx"
+        },
+        {
+          "offset": 3525896,
+          "old": "\"There are no uncommitted changes in this repository. Here are some friendly suggestions for what to do next.\"",
+          "new": "\"В репозитории нет незакоммиченных изменений. Выберите дальнейшее действие.\"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3531896,
+          "old": "\"Empty commit message\"",
+          "new": "\"Пустое сообщение коммита\"",
+          "source": "ui/history/commit-list-item.tsx"
+        },
+        {
+          "offset": 3538978,
+          "old": "\"This commit has not been pushed to the remote repository\"",
+          "new": "\"Этот коммит ещё не отправлен в удалённый репозиторий\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3540518,
+          "old": "\"Unknown user\"",
+          "new": "\"Неизвестный пользователь\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3541258,
+          "old": "\"Date: \"",
+          "new": "\"Дата: \"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3541826,
+          "old": "\"No commits to list\"",
+          "new": "\"Нет коммитов\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3542109,
+          "old": "\"Commits\"",
+          "new": "\"Коммиты\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3543731,
+          "old": "\"Reorder commits\"",
+          "new": "\"Изменить порядок коммитов\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3544893,
+          "old": "\"View on GitHub\"",
+          "new": "\"Открыть на GitHub\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3544978,
+          "old": "\"View on GitHub Enterprise\"",
+          "new": "\"Открыть на GitHub Enterprise\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3545035,
+          "old": "\"Amend commit…\"",
+          "new": "\"Исправить коммит…\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3545113,
+          "old": "\"Undo commit…\"",
+          "new": "\"Отменить коммит…\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3545250,
+          "old": "\"Reset to commit…\"",
+          "new": "\"Сбросить до коммита…\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3545403,
+          "old": "\"Checkout commit\"",
+          "new": "\"Переключиться на коммит\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3545531,
+          "old": "\"Reorder commit\"",
+          "new": "\"Изменить порядок коммита\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3545639,
+          "old": "\"Revert changes in commit\"",
+          "new": "\"Отменить изменения коммита\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3545805,
+          "old": "\"Create branch from commit\"",
+          "new": "\"Создать ветку из коммита\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3545910,
+          "old": "\"Create Tag…\"",
+          "new": "\"Создать тег…\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3546124,
+          "old": "\"Copy tags\"",
+          "new": "\"Копировать теги\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3546136,
+          "old": "\"Copy tag\"",
+          "new": "\"Копировать тег\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3546168,
+          "old": "\"Cherry-pick commit…\"",
+          "new": "\"Перенести коммит (Cherry-pick)…\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3546305,
+          "old": "\"Copy SHA\"",
+          "new": "\"Копировать SHA\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3547304,
+          "old": "\"Delete tag…\"",
+          "new": "\"Удалить тег…\"",
+          "source": "ui/history/commit-list.tsx"
+        },
+        {
+          "offset": 3551726,
+          "old": "\"Empty commit message\"",
+          "new": "\"Пустое сообщение коммита\"",
+          "source": "ui/history/expandable-commit-summary.tsx"
+        },
+        {
+          "offset": 3552968,
+          "old": "\"Collapse\"",
+          "new": "\"Свернуть\"",
+          "source": "ui/history/expandable-commit-summary.tsx"
+        },
+        {
+          "offset": 3552979,
+          "old": "\"Expand\"",
+          "new": "\"Развернуть\"",
+          "source": "ui/history/expandable-commit-summary.tsx"
+        },
+        {
+          "offset": 3553046,
+          "old": "\"Collapse commit details\"",
+          "new": "\"Свернуть подробности коммита\"",
+          "source": "ui/history/expandable-commit-summary.tsx"
+        },
+        {
+          "offset": 3553072,
+          "old": "\"Expand commit details\"",
+          "new": "\"Развернуть подробности коммита\"",
+          "source": "ui/history/expandable-commit-summary.tsx"
+        },
+        {
+          "offset": 3555492,
+          "old": "\"Unknown user\"",
+          "new": "\"Неизвестный пользователь\"",
+          "source": "ui/history/expandable-commit-summary.tsx"
+        },
+        {
+          "offset": 3556486,
+          "old": "\"Copy the full SHA\"",
+          "new": "\"Копировать полный SHA\"",
+          "source": "ui/history/expandable-commit-summary.tsx"
+        },
+        {
+          "offset": 3559332,
+          "old": "\"No file selected\"",
+          "new": "\"Файл не выбран\"",
+          "source": "ui/history/selected-commits.tsx"
+        },
+        {
+          "offset": 3561487,
+          "old": "\"No files in commit\"",
+          "new": "\"Нет файлов в коммите\"",
+          "source": "ui/history/selected-commits.tsx"
+        },
+        {
+          "offset": 3562632,
+          "old": "\"Selected commit file list\"",
+          "new": "\"Список файлов выбранного коммита\"",
+          "source": "ui/history/selected-commits.tsx"
+        },
+        {
+          "offset": 3563298,
+          "old": "\"You can:\"",
+          "new": "\"Вы можете:\"",
+          "source": "ui/history/selected-commits.tsx"
+        },
+        {
+          "offset": 3563470,
+          "old": "\"Drag the commits to the branch menu to cherry-pick them.\"",
+          "new": "\"Перетащить коммиты в меню веток, чтобы перенести их.\"",
+          "source": "ui/history/selected-commits.tsx"
+        },
+        {
+          "offset": 3563558,
+          "old": "\"Drag the commits to squash or reorder them.\"",
+          "new": "\"Перетащить коммиты для объединения или изменения порядка.\"",
+          "source": "ui/history/selected-commits.tsx"
+        },
+        {
+          "offset": 3563633,
+          "old": "\"Right click on multiple commits to see options.\"",
+          "new": "\"Щёлкнуть правой кнопкой мыши по нескольким коммитам для выбора действий.\"",
+          "source": "ui/history/selected-commits.tsx"
+        },
+        {
+          "offset": 3563920,
+          "old": "\"File does not exist on disk\"",
+          "new": "\"Файл отсутствует на диске\"",
+          "source": "ui/history/selected-commits.tsx"
+        },
+        {
+          "offset": 3564339,
+          "old": "\"View on GitHub\"",
+          "new": "\"Открыть на GitHub\"",
+          "source": "ui/history/selected-commits.tsx"
+        },
+        {
+          "offset": 3564415,
+          "old": "\"View on GitHub Enterprise\"",
+          "new": "\"Открыть на GitHub Enterprise\"",
+          "source": "ui/history/selected-commits.tsx"
+        },
+        {
+          "offset": 3575950,
+          "old": "\"Select branch to compare…\"",
+          "new": "\"Выберите ветку для сравнения…\"",
+          "source": "ui/history/compare.tsx"
+        },
+        {
+          "offset": 3575985,
+          "old": "\"No branches to compare\"",
+          "new": "\"Нет веток для сравнения\"",
+          "source": "ui/history/compare.tsx"
+        },
+        {
+          "offset": 3576218,
+          "old": "\"Branch filter\"",
+          "new": "\"Фильтр веток\"",
+          "source": "ui/history/compare.tsx"
+        },
+        {
+          "offset": 3577146,
+          "old": "\"No history\"",
+          "new": "\"Нет истории\"",
+          "source": "ui/history/compare.tsx"
+        },
+        {
+          "offset": 3588550,
+          "old": "d().createElement(\"h3\",null,\"Get started\")",
+          "new": "d().createElement(\"h3\",null,\"Начало работы\")",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3597681,
+          "old": "id:\"changes-tab\"},d().createElement(\"span\",null,\"Changes\")",
+          "new": "id:\"changes-tab\"},d().createElement(\"span\",null,\"Изменения\")",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3597819,
+          "old": "id:\"history-tab\"},d().createElement(\"span\",null,\"History\")",
+          "new": "id:\"history-tab\"},d().createElement(\"span\",null,\"История\")",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3614977,
+          "old": "\"Rename branch\"",
+          "new": "\"Переименовать ветку\"",
+          "source": "ui/rename-branch/rename-branch-dialog.tsx"
+        },
+        {
+          "offset": 3615459,
+          "old": "\"Name\"",
+          "new": "\"Имя\"",
+          "source": "ui/rename-branch/rename-branch-dialog.tsx"
+        },
+        {
+          "offset": 3616554,
+          "old": "\"Delete branch\"",
+          "new": "\"Удалить ветку\"",
+          "source": "ui/delete-branch/delete-branch-dialog.tsx"
+        },
+        {
+          "offset": 3617041,
+          "old": "\"This action cannot be undone.\"",
+          "new": "\"Это действие нельзя отменить.\"",
+          "source": "ui/delete-branch/delete-branch-dialog.tsx"
+        },
+        {
+          "offset": 3617180,
+          "old": "\"Delete\"",
+          "new": "\"Удалить\"",
+          "source": "ui/delete-branch/delete-branch-dialog.tsx"
+        },
+        {
+          "offset": 3617529,
+          "old": "\"Yes, delete this branch on the remote\"",
+          "new": "\"Да, удалить также в удалённом репозитории\"",
+          "source": "ui/delete-branch/delete-branch-dialog.tsx"
+        },
+        {
+          "offset": 3618127,
+          "old": "\"Delete remote branch\"",
+          "new": "\"Удалить удалённую ветку\"",
+          "source": "ui/delete-branch/delete-remote-branch-dialog.tsx"
+        },
+        {
+          "offset": 3618586,
+          "old": "\"This action cannot be undone.\"",
+          "new": "\"Это действие нельзя отменить.\"",
+          "source": "ui/delete-branch/delete-remote-branch-dialog.tsx"
+        },
+        {
+          "offset": 3618823,
+          "old": "\"Delete\"",
+          "new": "\"Удалить\"",
+          "source": "ui/delete-branch/delete-remote-branch-dialog.tsx"
+        },
+        {
+          "offset": 3619718,
+          "old": "\"Discard all changes\"",
+          "new": "\"Отменить все изменения\"",
+          "source": "ui/discard-changes/discard-changes-dialog.tsx"
+        },
+        {
+          "offset": 3619740,
+          "old": "\"Discard changes\"",
+          "new": "\"Отменить изменения\"",
+          "source": "ui/discard-changes/discard-changes-dialog.tsx"
+        },
+        {
+          "offset": 3619814,
+          "old": "\"Confirm discard all changes\"",
+          "new": "\"Подтвердите отмену всех изменений\"",
+          "source": "ui/discard-changes/discard-changes-dialog.tsx"
+        },
+        {
+          "offset": 3619844,
+          "old": "\"Confirm discard changes\"",
+          "new": "\"Подтвердите отмену изменений\"",
+          "source": "ui/discard-changes/discard-changes-dialog.tsx"
+        },
+        {
+          "offset": 3620685,
+          "old": "\"Do not show this message again\"",
+          "new": "\"Больше не показывать это сообщение\"",
+          "source": "ui/discard-changes/discard-changes-dialog.tsx"
+        },
+        {
+          "offset": 3621121,
+          "old": "\"Are you sure you want to discard all changes to:\"",
+          "new": "\"Вы уверены, что хотите отменить все изменения в:\"",
+          "source": "ui/discard-changes/discard-changes-dialog.tsx"
+        },
+        {
+          "offset": 3622959,
+          "old": "\"Welcome to GitHub Desktop\"",
+          "new": "\"Добро пожаловать в GitHub Desktop\"",
+          "source": "ui/welcome/start.tsx"
+        },
+        {
+          "offset": 3623794,
+          "old": "\"Sign in to GitHub.com\"",
+          "new": "\"Войти в GitHub.com\"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3623941,
+          "old": "\"Cancel\"",
+          "new": "\"Отмена\"",
+          "source": "ui/welcome/start.tsx"
+        },
+        {
+          "offset": 3627986,
+          "old": "\"Sign in to your GitHub Enterprise\"",
+          "new": "\"Войти в GitHub Enterprise\"",
+          "source": "ui/welcome/sign-in-enterprise.tsx"
+        },
+        {
+          "offset": 3628074,
+          "old": "\"Sign in to your GitHub Enterprise\"",
+          "new": "\"Войти в GitHub Enterprise\"",
+          "source": "ui/welcome/sign-in-enterprise.tsx"
+        },
+        {
+          "offset": 3628224,
+          "old": "\"Cancel\"",
+          "new": "\"Отмена\"",
+          "source": "ui/welcome/sign-in-enterprise.tsx"
+        },
+        {
+          "offset": 3633862,
+          "old": "\"Configure Git\"",
+          "new": "\"Настроить Git\"",
+          "source": "ui/welcome/configure-git.tsx"
+        },
+        {
+          "offset": 3633930,
+          "old": "\"Configure Git\"",
+          "new": "\"Настроить Git\"",
+          "source": "ui/welcome/configure-git.tsx"
+        },
+        {
+          "offset": 3634200,
+          "old": "\"Finish\"",
+          "new": "\"Готово\"",
+          "source": "ui/welcome/configure-git.tsx"
+        },
+        {
+          "offset": 3634337,
+          "old": "\"Cancel\"",
+          "new": "\"Отмена\"",
+          "source": "ui/welcome/configure-git.tsx"
+        },
+        {
+          "offset": 3649348,
+          "old": "\"Accounts\"",
+          "new": "\"Аккаунты\"",
+          "source": "ui/preferences/accounts.tsx"
+        },
+        {
+          "offset": 3649417,
+          "old": "\"Sign in to GitHub.com or GitHub Enterprise to access your repositories.\"",
+          "new": "\"Войдите в GitHub.com или GitHub Enterprise для доступа к репозиториям.\"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3649643,
+          "old": "\"Add account\"",
+          "new": "\"Добавить аккаунт\"",
+          "source": "ui/preferences/accounts.tsx"
+        },
+        {
+          "offset": 3650885,
+          "old": "\"Manage repositories…\"",
+          "new": "\"Управление репозиториями…\"",
+          "source": "ui/preferences/accounts.tsx"
+        },
+        {
+          "offset": 3650981,
+          "old": "\"Sign out\"",
+          "new": "\"Выйти\"",
+          "source": "ui/preferences/accounts.tsx"
+        },
+        {
+          "offset": 3652196,
+          "old": "\"Background updates\"",
+          "new": "\"Фоновые обновления\"",
+          "source": "ui/preferences/advanced.tsx"
+        },
+        {
+          "offset": 3652246,
+          "old": "\"Show status icons in the repository list\"",
+          "new": "\"Показывать значки состояния в списке репозиториев\"",
+          "source": "ui/preferences/advanced.tsx"
+        },
+        {
+          "offset": 3653000,
+          "old": "\"Usage\"",
+          "new": "\"Использование\"",
+          "source": "ui/preferences/advanced.tsx"
+        },
+        {
+          "offset": 3653190,
+          "old": "\"Network and credentials\"",
+          "new": "\"Сеть и учётные данные\"",
+          "source": "ui/preferences/advanced.tsx"
+        },
+        {
+          "offset": 3653325,
+          "old": "\"Use Git Credential Manager\"",
+          "new": "\"Использовать Git Credential Manager\"",
+          "source": "ui/preferences/advanced.tsx"
+        },
+        {
+          "offset": 3653995,
+          "old": "\"Use system OpenSSH (recommended)\"",
+          "new": "\"Использовать системный OpenSSH (рекомендуется)\"",
+          "source": "ui/preferences/advanced.tsx"
+        },
+        {
+          "offset": 3654931,
+          "old": "\"Load Git hook environment variables from shell\"",
+          "new": "\"Загружать переменные окружения хуков Git из оболочки\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3655619,
+          "old": "\"Shell to use when loading environment\"",
+          "new": "\"Оболочка для загрузки окружения\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3655927,
+          "old": "\"Cache Git hook environment variables\"",
+          "new": "\"Кэшировать переменные окружения хуков Git\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3656513,
+          "old": "\"Author\"",
+          "new": "\"Автор\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3656553,
+          "old": "\"Default branch\"",
+          "new": "\"Ветка по умолчанию\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3656601,
+          "old": "\"Hooks\"",
+          "new": "\"Хуки\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3657030,
+          "old": "\"Commit name and email\"",
+          "new": "\"Имя автора и email\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3657550,
+          "old": "\"Use Git configuration\"",
+          "new": "\"Использовать конфигурацию Git\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3657574,
+          "old": "\"Use a separate identity for each account\"",
+          "new": "\"Использовать отдельные данные для каждого аккаунта\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3658155,
+          "old": "\"Manage authorship for external applications\"",
+          "new": "\"Управлять авторством для внешних приложений\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3658742,
+          "old": "\"Sign in to an account to configure its commit identity.\"",
+          "new": "\"Войдите в аккаунт для настройки авторства коммитов.\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3660195,
+          "old": "\"Done editing global Git identity\"",
+          "new": "\"Завершить изменение глобального автора Git\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3660230,
+          "old": "\"Edit global Git identity\"",
+          "new": "\"Изменить глобального автора Git\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3660260,
+          "old": "\"Done\"",
+          "new": "\"Готово\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3660267,
+          "old": "\"Edit\"",
+          "new": "\"Изменить\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3662735,
+          "old": "\"Signed out\"",
+          "new": "\"Выполнен выход\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3662992,
+          "old": "\"Done editing\"",
+          "new": "\"Завершить редактирование\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3663007,
+          "old": "\"Edit\"",
+          "new": "\"Изменить\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3663033,
+          "old": "\"Done\"",
+          "new": "\"Готово\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3663040,
+          "old": "\"Edit\"",
+          "new": "\"Изменить\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3663195,
+          "old": "\"Name\"",
+          "new": "\"Имя\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3663322,
+          "old": "\"Email\"",
+          "new": "\"Электронная почта\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3663669,
+          "old": "\"No name\"",
+          "new": "\"Нет имени\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3663841,
+          "old": "\"No email\"",
+          "new": "\"Нет email\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3664243,
+          "old": "\"Custom\"",
+          "new": "\"Пользовательские\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3664252,
+          "old": "\"From your profile\"",
+          "new": "\"Из вашего профиля\"",
+          "source": "ui/preferences/git.tsx"
+        },
+        {
+          "offset": 3665992,
+          "old": "\"Light\"",
+          "new": "\"Светлая\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3666152,
+          "old": "\"Dark\"",
+          "new": "\"Тёмная\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3666453,
+          "old": "\"System\"",
+          "new": "\"Системная\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3666565,
+          "old": "\"Loading system theme\"",
+          "new": "\"Загрузка системной темы\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3666763,
+          "old": "\"Theme\"",
+          "new": "\"Тема\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3667139,
+          "old": "\"Formatting\"",
+          "new": "\"Форматирование\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3667207,
+          "old": "\"Date format\"",
+          "new": "\"Формат даты\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3667414,
+          "old": "\"Time format\"",
+          "new": "\"Формат времени\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3667622,
+          "old": "\"Number format\"",
+          "new": "\"Формат чисел\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3667890,
+          "old": "\"Prefer absolute dates over relative\"",
+          "new": "\"Предпочитать абсолютные даты относительным\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3668162,
+          "old": "\"Miscellaneous\"",
+          "new": "\"Прочее\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3668251,
+          "old": "\"Diff tab size\"",
+          "new": "\"Размер табуляции в различиях\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3668477,
+          "old": "\"Always show worktree list\"",
+          "new": "\"Всегда показывать список рабочих деревьев\"",
+          "source": "ui/preferences/appearance.tsx"
+        },
+        {
+          "offset": 3669220,
+          "old": "\"Path\"",
+          "new": "\"Путь\"",
+          "source": "ui/preferences/custom-integration-form.tsx"
+        },
+        {
+          "offset": 3669317,
+          "old": "\"Path to executable\"",
+          "new": "\"Путь к исполняемому файлу\"",
+          "source": "ui/preferences/custom-integration-form.tsx"
+        },
+        {
+          "offset": 3669454,
+          "old": "\"Choose…\"",
+          "new": "\"Выбрать…\"",
+          "source": "ui/preferences/custom-integration-form.tsx"
+        },
+        {
+          "offset": 3669518,
+          "old": "\"Arguments\"",
+          "new": "\"Аргументы\"",
+          "source": "ui/preferences/custom-integration-form.tsx"
+        },
+        {
+          "offset": 3669605,
+          "old": "\"Command line arguments\"",
+          "new": "\"Аргументы командной строки\"",
+          "source": "ui/preferences/custom-integration-form.tsx"
+        },
+        {
+          "offset": 3669824,
+          "old": "\"This path does not appear to be a valid executable.\"",
+          "new": "\"По этому пути нет корректного исполняемого файла.\"",
+          "source": "ui/preferences/custom-integration-form.tsx"
+        },
+        {
+          "offset": 3670252,
+          "old": "\"These arguments are not valid.\"",
+          "new": "\"Недопустимые аргументы.\"",
+          "source": "ui/preferences/custom-integration-form.tsx"
+        },
+        {
+          "offset": 3670640,
+          "old": "\"Executables\"",
+          "new": "\"Исполняемые файлы\"",
+          "source": "ui/preferences/custom-integration-form.tsx"
+        },
+        {
+          "offset": 3673656,
+          "old": "\"External editor\"",
+          "new": "\"Внешний редактор\"",
+          "source": "ui/preferences/integrations.tsx"
+        },
+        {
+          "offset": 3673835,
+          "old": "\"Configure custom editor…\"",
+          "new": "\"Настроить пользовательский редактор…\"",
+          "source": "ui/preferences/integrations.tsx"
+        },
+        {
+          "offset": 3674991,
+          "old": "\"Shell\"",
+          "new": "\"Терминал\"",
+          "source": "ui/preferences/integrations.tsx"
+        },
+        {
+          "offset": 3675151,
+          "old": "\"Configure custom shell…\"",
+          "new": "\"Настроить пользовательскую оболочку…\"",
+          "source": "ui/preferences/integrations.tsx"
+        },
+        {
+          "offset": 3676016,
+          "old": "\"Choose GitHub Copilot\"",
+          "new": "\"Выбрать GitHub Copilot\"",
+          "source": "ui/preferences/integrations.tsx"
+        },
+        {
+          "offset": 3676672,
+          "old": "\"App location\"",
+          "new": "\"Расположение приложения\"",
+          "source": "ui/preferences/integrations.tsx"
+        },
+        {
+          "offset": 3676945,
+          "old": "\"Choose…\"",
+          "new": "\"Выбрать…\"",
+          "source": "ui/preferences/integrations.tsx"
+        },
+        {
+          "offset": 3677379,
+          "old": "\"External editor\"",
+          "new": "\"Внешний редактор\"",
+          "source": "ui/preferences/integrations.tsx"
+        },
+        {
+          "offset": 3677645,
+          "old": "\"Shell\"",
+          "new": "\"Терминал\"",
+          "source": "ui/preferences/integrations.tsx"
+        },
+        {
+          "offset": 3680501,
+          "old": "\"Ask me where I want the changes to go\"",
+          "new": "\"Спрашивать, куда перенести изменения\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3680573,
+          "old": "\"Always bring my changes to my new branch\"",
+          "new": "\"Всегда переносить мои изменения в новую ветку\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3680653,
+          "old": "\"Always stash and leave my changes on the current branch\"",
+          "new": "\"Всегда откладывать изменения в текущей ветке\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3681430,
+          "old": "\"Committing changes hidden by filter\"",
+          "new": "\"Коммит изменений, скрытых фильтром\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3681910,
+          "old": "\"Removing repositories\"",
+          "new": "\"Удаление репозиториев\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3682067,
+          "old": "\"Discarding changes\"",
+          "new": "\"Отмена изменений\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3682215,
+          "old": "\"Discarding changes permanently\"",
+          "new": "\"Безвозвратная отмена изменений\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3682397,
+          "old": "\"Discarding stash\"",
+          "new": "\"Удаление отложенных изменений\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3682539,
+          "old": "\"Checking out a commit\"",
+          "new": "\"Переключение на коммит\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3682690,
+          "old": "\"Force pushing\"",
+          "new": "\"Принудительная отправка\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3682823,
+          "old": "\"Undo commit\"",
+          "new": "\"Отмена коммита\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3682956,
+          "old": "\"Overriding commit message with generated message\"",
+          "new": "\"Замена сообщения коммита сгенерированным\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3683148,
+          "old": "\"Removing worktrees\"",
+          "new": "\"Удаление рабочих деревьев\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3683433,
+          "old": "\"Commit Length\"",
+          "new": "\"Длина сообщения коммита\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3683478,
+          "old": "\"Show commit length warning\"",
+          "new": "\"Предупреждать о длине коммита\"",
+          "source": "ui/preferences/prompts.tsx"
+        },
+        {
+          "offset": 3684073,
+          "old": "\"Notifications\"",
+          "new": "\"Уведомления\"",
+          "source": "ui/preferences/notifications.tsx"
+        },
+        {
+          "offset": 3684118,
+          "old": "\"Enable notifications\"",
+          "new": "\"Включить уведомления\"",
+          "source": "ui/preferences/notifications.tsx"
+        },
+        {
+          "offset": 3685880,
+          "old": "\"Accessibility\"",
+          "new": "\"Специальные возможности\"",
+          "source": "ui/preferences/accessibility.tsx"
+        },
+        {
+          "offset": 3685925,
+          "old": "\"Underline links\"",
+          "new": "\"Подчёркивать ссылки\"",
+          "source": "ui/preferences/accessibility.tsx"
+        },
+        {
+          "offset": 3686376,
+          "old": "\"Show check marks in the diff\"",
+          "new": "\"Показывать отметки в различиях\"",
+          "source": "ui/preferences/accessibility.tsx"
+        },
+        {
+          "offset": 3715039,
+          "old": "\"Options\"",
+          "new": "\"Настройки\"",
+          "source": "ui/preferences/preferences.tsx"
+        },
+        {
+          "offset": 3715530,
+          "old": "symbol:Ye.MVM}),\"Integrations\"",
+          "new": "symbol:Ye.MVM}),\"Интеграции\"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3715896,
+          "old": "symbol:Ye.FUl}),\"Appearance\"",
+          "new": "symbol:Ye.FUl}),\"Оформление\"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3716155,
+          "old": "symbol:Ye.b1_}),\"Prompts\"",
+          "new": "symbol:Ye.b1_}),\"Подтверждения\"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3716278,
+          "old": "symbol:Ye.m1g}),\"Advanced\"",
+          "new": "symbol:Ye.m1g}),\"Дополнительно\"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3728867,
+          "old": "\"Save\"",
+          "new": "\"Сохранить\"",
+          "source": "ui/preferences/preferences.tsx"
+        },
+        {
+          "offset": 3765018,
+          "old": "\"Files that exceed the limit\"",
+          "new": "\"Файлы, превышающие ограничение\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3765885,
+          "old": "\"File size limit exceeded\"",
+          "new": "\"Превышен допустимый размер файла\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3765948,
+          "old": "\"Clone failed\"",
+          "new": "\"Ошибка клонирования\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3765984,
+          "old": "\"Failed to push\"",
+          "new": "\"Не удалось отправить изменения\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3766088,
+          "old": "\"Failed creating repository\"",
+          "new": "\"Не удалось создать репозиторий\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3766136,
+          "old": "\"Commit failed\"",
+          "new": "\"Не удалось создать коммит\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3766159,
+          "old": "\"Error\"",
+          "new": "\"Ошибка\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3767193,
+          "old": "\"Retry push\"",
+          "new": "\"Повторить отправку\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3767258,
+          "old": "\"Close\"",
+          "new": "\"Закрыть\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3767433,
+          "old": "\"Retry clone\"",
+          "new": "\"Повторить клонирование\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3767627,
+          "old": "\"Close\"",
+          "new": "\"Закрыть\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3767692,
+          "old": "\"Open options\"",
+          "new": "\"Открыть настройки\"",
+          "source": "ui/app-error.tsx"
+        },
+        {
+          "offset": 3773050,
+          "old": "\"This directory appears to be a bare repository. Bare repositories are not currently supported.\"",
+          "new": "\"Эта папка является bare-репозиторием. Такие репозитории пока не поддерживаются.\"",
+          "source": "ui/add-repository/add-existing-repository.tsx"
+        },
+        {
+          "offset": 3774377,
+          "old": "\"This directory does not appear to be a Git repository. Would you like to create a repository here instead?\"",
+          "new": "\"Эта папка не является репозиторием Git. Создать здесь репозиторий?\"",
+          "source": "ui/add-repository/add-existing-repository.tsx"
+        },
+        {
+          "offset": 3774566,
+          "old": "\"This directory does not appear to be a Git repository.\"",
+          "new": "\"Эта папка не является репозиторием Git.\"",
+          "source": "ui/add-repository/add-existing-repository.tsx"
+        },
+        {
+          "offset": 3775156,
+          "old": "\"Add local repository\"",
+          "new": "\"Добавить локальный репозиторий\"",
+          "source": "ui/add-repository/add-existing-repository.tsx"
+        },
+        {
+          "offset": 3775409,
+          "old": "\"Local path\"",
+          "new": "\"Локальный путь\"",
+          "source": "ui/add-repository/add-existing-repository.tsx"
+        },
+        {
+          "offset": 3775592,
+          "old": "\"Choose…\"",
+          "new": "\"Выбрать…\"",
+          "source": "ui/add-repository/add-existing-repository.tsx"
+        },
+        {
+          "offset": 3775686,
+          "old": "\"Add repository\"",
+          "new": "\"Добавить репозиторий\"",
+          "source": "ui/add-repository/add-existing-repository.tsx"
+        },
+        {
+          "offset": 3786405,
+          "old": "\"Git ignore\"",
+          "new": "\"Шаблон .gitignore\"",
+          "source": "ui/add-repository/create-repository.tsx"
+        },
+        {
+          "offset": 3786707,
+          "old": "\"License\"",
+          "new": "\"Лицензия\"",
+          "source": "ui/add-repository/create-repository.tsx"
+        },
+        {
+          "offset": 3789406,
+          "old": "\"Create a new repository\"",
+          "new": "\"Создать репозиторий\"",
+          "source": "ui/add-repository/create-repository.tsx"
+        },
+        {
+          "offset": 3790305,
+          "old": "\"Description\"",
+          "new": "\"Описание\"",
+          "source": "ui/add-repository/create-repository.tsx"
+        },
+        {
+          "offset": 3790519,
+          "old": "\"Initialize this repository with a README\"",
+          "new": "\"Создать репозиторий с файлом README\"",
+          "source": "ui/add-repository/create-repository.tsx"
+        },
+        {
+          "offset": 3790863,
+          "old": "\"Create repository\"",
+          "new": "\"Создать репозиторий\"",
+          "source": "ui/add-repository/create-repository.tsx"
+        },
+        {
+          "offset": 3792408,
+          "old": "\"URL or username/repository\"",
+          "new": "\"URL или имя пользователя/репозиторий\"",
+          "source": "ui/clone-repository/clone-generic-repository.tsx"
+        },
+        {
+          "offset": 3792599,
+          "old": "\"Repository URL or GitHub username and repository\"",
+          "new": "\"URL репозитория или имя пользователя и репозиторий GitHub\"",
+          "source": "ui/clone-repository/clone-generic-repository.tsx"
+        },
+        {
+          "offset": 3792812,
+          "old": "\"Local path\"",
+          "new": "\"Локальный путь\"",
+          "source": "ui/clone-repository/clone-generic-repository.tsx"
+        },
+        {
+          "offset": 3792957,
+          "old": "\"Choose…\"",
+          "new": "\"Выбрать…\"",
+          "source": "ui/clone-repository/clone-generic-repository.tsx"
+        },
+        {
+          "offset": 3794836,
+          "old": "\"Filter your repositories\"",
+          "new": "\"Фильтр репозиториев\"",
+          "source": "ui/clone-repository/cloneable-repository-filter-list.tsx"
+        },
+        {
+          "offset": 3795797,
+          "old": "\"Archived\"",
+          "new": "\"Архивные\"",
+          "source": "ui/clone-repository/cloneable-repository-filter-list.tsx"
+        },
+        {
+          "offset": 3795840,
+          "old": "\"Refresh the list of repositories\"",
+          "new": "\"Обновить список репозиториев\"",
+          "source": "ui/clone-repository/cloneable-repository-filter-list.tsx"
+        },
+        {
+          "offset": 3797835,
+          "old": "\"Local path\"",
+          "new": "\"Локальный путь\"",
+          "source": "ui/clone-repository/clone-github-repository.tsx"
+        },
+        {
+          "offset": 3797980,
+          "old": "\"Choose…\"",
+          "new": "\"Выбрать…\"",
+          "source": "ui/clone-repository/clone-github-repository.tsx"
+        },
+        {
+          "offset": 3799781,
+          "old": "\"Clone a repository\"",
+          "new": "\"Клонировать репозиторий\"",
+          "source": "ui/clone-repository/clone-repository.tsx"
+        },
+        {
+          "offset": 3800938,
+          "old": "\"Clone\"",
+          "new": "\"Клонировать\"",
+          "source": "ui/clone-repository/clone-repository.tsx"
+        },
+        {
+          "offset": 3803445,
+          "old": "\"Sign in\"",
+          "new": "\"Войти\"",
+          "source": "ui/clone-repository/clone-repository.tsx"
+        },
+        {
+          "offset": 3803687,
+          "old": "\"Sign in to GitHub Enterprise\"",
+          "new": "\"Войти в GitHub Enterprise\"",
+          "source": "ui/clone-repository/clone-repository.tsx"
+        },
+        {
+          "offset": 3804984,
+          "old": "\"Select\"",
+          "new": "\"Выбрать\"",
+          "source": "ui/clone-repository/clone-repository.tsx"
+        },
+        {
+          "offset": 3805008,
+          "old": "\"Clone As:\"",
+          "new": "\"Клонировать как:\"",
+          "source": "ui/clone-repository/clone-repository.tsx"
+        },
+        {
+          "offset": 3812377,
+          "old": "\"Name\"",
+          "new": "\"Имя\"",
+          "source": "ui/create-branch/create-branch-dialog.tsx"
+        },
+        {
+          "offset": 3813102,
+          "old": "\"Create a branch\"",
+          "new": "\"Создать ветку\"",
+          "source": "ui/create-branch/create-branch-dialog.tsx"
+        },
+        {
+          "offset": 3813197,
+          "old": "\"Create branch\"",
+          "new": "\"Создать ветку\"",
+          "source": "ui/create-branch/create-branch-dialog.tsx"
+        },
+        {
+          "offset": 3817074,
+          "old": "\"Create branch based on…\"",
+          "new": "\"Создать ветку на основе…\"",
+          "source": "ui/create-branch/create-branch-dialog.tsx"
+        },
+        {
+          "offset": 3828885,
+          "old": "\"Organization\"",
+          "new": "\"Организация\"",
+          "source": "ui/publish-repository/publish-repository.tsx"
+        },
+        {
+          "offset": 3829281,
+          "old": "\"Name\"",
+          "new": "\"Имя\"",
+          "source": "ui/publish-repository/publish-repository.tsx"
+        },
+        {
+          "offset": 3829421,
+          "old": "\"Description\"",
+          "new": "\"Описание\"",
+          "source": "ui/publish-repository/publish-repository.tsx"
+        },
+        {
+          "offset": 3829684,
+          "old": "\"Keep this code private\"",
+          "new": "\"Сохранить репозиторий закрытым\"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3830594,
+          "old": "\"Publish repository\"",
+          "new": "\"Опубликовать репозиторий\"",
+          "source": "ui/publish-repository/publish.tsx"
+        },
+        {
+          "offset": 3831942,
+          "old": "\"Sign in\"",
+          "new": "\"Войти\"",
+          "source": "ui/publish-repository/publish.tsx"
+        },
+        {
+          "offset": 3832183,
+          "old": "\"Sign in to GitHub Enterprise\"",
+          "new": "\"Войти в GitHub Enterprise\"",
+          "source": "ui/publish-repository/publish.tsx"
+        },
+        {
+          "offset": 3832421,
+          "old": "\"Publish repository\"",
+          "new": "\"Опубликовать репозиторий\"",
+          "source": "ui/publish-repository/publish.tsx"
+        },
+        {
+          "offset": 3839674,
+          "old": "\"Create a New Repository on your local drive…\"",
+          "new": "\"Создать репозиторий на компьютере…\"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3839821,
+          "old": "\"Add an Existing Repository from your local drive…\"",
+          "new": "\"Добавить существующий репозиторий с компьютера…\"",
+          "source": "manual contextual match"
+        },
+        {
+          "offset": 3862555,
+          "old": "\"Files too large\"",
+          "new": "\"Слишком большие файлы\"",
+          "source": "ui/changes/oversized-files-warning.tsx"
+        },
+        {
+          "offset": 3863213,
+          "old": "\"Commit anyway\"",
+          "new": "\"Всё равно создать коммит\"",
+          "source": "ui/changes/oversized-files-warning.tsx"
+        },
+        {
+          "offset": 3880075,
+          "old": "\"Discard changes\"",
+          "new": "\"Отменить изменения\"",
+          "source": "ui/discard-changes/discard-selection-dialog.tsx"
+        },
+        {
+          "offset": 3880199,
+          "old": "\"Confirm discard changes\"",
+          "new": "\"Подтвердить отмену изменений\"",
+          "source": "ui/discard-changes/discard-selection-dialog.tsx"
+        },
+        {
+          "offset": 3880390,
+          "old": "\"Are you sure you want to discard the selected changes to:\"",
+          "new": "\"Вы уверены, что хотите отменить выбранные изменения в:\"",
+          "source": "ui/discard-changes/discard-selection-dialog.tsx"
+        },
+        {
+          "offset": 3880587,
+          "old": "\"Do not show this message again\"",
+          "new": "\"Больше не показывать это сообщение\"",
+          "source": "ui/discard-changes/discard-selection-dialog.tsx"
+        },
+        {
+          "offset": 3975427,
+          "old": "\"Discarded changes will be unrecoverable\"",
+          "new": "\"Отменённые изменения нельзя будет восстановить\"",
+          "source": "ui/discard-changes/discard-changes-retry-dialog.tsx"
+        },
+        {
+          "offset": 3975880,
+          "old": "\"Restricted access to move the file(s).\"",
+          "new": "\"Ограничен доступ для перемещения файлов.\"",
+          "source": "ui/discard-changes/discard-changes-retry-dialog.tsx"
+        },
+        {
+          "offset": 3976132,
+          "old": "\"Do not show this message again\"",
+          "new": "\"Больше не показывать это сообщение\"",
+          "source": "ui/discard-changes/discard-changes-retry-dialog.tsx"
+        },
+        {
+          "offset": 3976347,
+          "old": "\"Permanently discard changes\"",
+          "new": "\"Удалить изменения безвозвратно\"",
+          "source": "ui/discard-changes/discard-changes-retry-dialog.tsx"
+        },
+        {
+          "offset": 3976391,
+          "old": "\"This will discard changes and they will be unrecoverable.\"",
+          "new": "\"Изменения будут отменены без возможности восстановления.\"",
+          "source": "ui/discard-changes/discard-changes-retry-dialog.tsx"
+        },
+        {
+          "offset": 3976468,
+          "old": "\"Cancel\"",
+          "new": "\"Отмена\"",
+          "source": "ui/discard-changes/discard-changes-retry-dialog.tsx"
+        },
+        {
+          "offset": 3983229,
+          "old": "\"Choose a base branch\"",
+          "new": "\"Выбрать базовую ветку\"",
+          "source": "ui/branches/branch-select.tsx"
+        },
+        {
+          "offset": 4008764,
+          "old": "\"Commit filtered changes?\"",
+          "new": "\"Включить в коммит отфильтрованные изменения?\"",
+          "source": "ui/changes/confirm-commit-filtered-changes-dialog.tsx"
+        },
+        {
+          "offset": 4009274,
+          "old": "\"Do not show this message again\"",
+          "new": "\"Больше не показывать это сообщение\"",
+          "source": "ui/changes/confirm-commit-filtered-changes-dialog.tsx"
+        },
+        {
+          "offset": 4009493,
+          "old": "\"Commit anyway\"",
+          "new": "\"Всё равно создать коммит\"",
+          "source": "ui/changes/confirm-commit-filtered-changes-dialog.tsx"
+        },
+        {
+          "offset": 4009526,
+          "old": "\"Cancel\"",
+          "new": "\"Отмена\"",
+          "source": "ui/changes/confirm-commit-filtered-changes-dialog.tsx"
+        },
+        {
+          "offset": 4105497,
+          "old": "\"Select a repository\"",
+          "new": "\"Выбрать репозиторий\"",
+          "source": "ui/app.tsx"
+        },
+        {
+          "offset": 4105532,
+          "old": "\"No repositories\"",
+          "new": "\"Нет репозиториев\"",
+          "source": "ui/app.tsx"
+        },
+        {
+          "offset": 4105879,
+          "old": "\"Current repository\"",
+          "new": "\"Текущий репозиторий\"",
+          "source": "ui/app.tsx"
+        },
+        {
+          "offset": 4121395,
+          "old": "\"No repository selected\"",
+          "new": "\"Репозиторий не выбран\"",
+          "source": "ui/app.tsx"
+        }
+      ]
+    }
+  ]
+}
