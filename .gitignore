@@ -1,0 +1,48 @@
+# Личные данные, конфигурации и учётные данные
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+*.local
+
+# Оригинальные и изменённые бандлы GitHub Desktop
+main.js
+renderer.js
+*.js.map
+*.patched.js
+GitHubDesktop-*-source.zip
+GitHubDesktop-RU-*.zip
+
+# Локальные копии, тестовое окружение и артефакты сборки
+/backup/
+/backups/
+/original/
+/originals/
+/work/
+/scratch/
+/tmp/
+/dist/
+/build/
+/artifacts/
+ru-backup-*/
+.ru-stage-*
+.ru-replace-*
+*.bak
+*.tmp
+*.log
+
+# Зависимости и настройки редакторов
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
